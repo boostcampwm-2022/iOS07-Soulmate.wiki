@@ -9,6 +9,7 @@
 
 - [Core Time](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#%EF%B8%8F-%EC%BD%94%EC%96%B4-%ED%83%80%EC%9E%84)
 - [Commit Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#commit-convension)  
+- [PR Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#pr-convention)
 
 # 🗓 미팅 기록 
 
