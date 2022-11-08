@@ -12,7 +12,7 @@
 
   
   
-<h2>Commit Convension</h2>
+<h2>Commit Convention</h2>
 
 
 태그 이름 | 설명
