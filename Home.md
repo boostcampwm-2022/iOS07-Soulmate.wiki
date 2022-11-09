@@ -7,7 +7,7 @@ S012_김종헌 | S039_이상민 | S048_장승태 | S058_한종우
 
 # 그라운드 룰
 
-- [Core Time](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#%EF%B8%8F-%EC%BD%94%EC%96%B4-%ED%83%80%EC%9E%84)
+- [Core Time & 공통 규칙](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#%EF%B8%8F-%EC%BD%94%EC%96%B4-%ED%83%80%EC%9E%84)
 - [Commit Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#commit-convension)  
 - [PR Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#pr-convention)
 - [백로그](https://www.notion.so/termblur/TeamProject-b4f149ab4ba34d27a25365a18354c9eb)
