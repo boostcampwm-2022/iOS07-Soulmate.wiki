@@ -11,6 +11,7 @@ S012_김종헌 | S039_이상민 | S048_장승태 | S058_한종우
 - [Commit Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#commit-convension)  
 - [PR Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#pr-convention)
 - [백로그](https://www.notion.so/termblur/TeamProject-b4f149ab4ba34d27a25365a18354c9eb)
+- [협업 규칙](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99)
 
 # 🗓 미팅 기록 
 
