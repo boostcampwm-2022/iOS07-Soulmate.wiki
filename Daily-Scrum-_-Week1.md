@@ -14,3 +14,9 @@
 
 
 # Day3
+
+- 기획 수정 및 보완
+- 왜 combine, MVVM-C 사용하는지 이유 남기기 (리뷰어님이 요청)
+- 아키텍쳐 그림 업로드
+- 앱플로우 업로드
+- 깃플로우 업로드 (ref. https://github.com/orgs/boostcampwm-2022/projects/48/views/1)
