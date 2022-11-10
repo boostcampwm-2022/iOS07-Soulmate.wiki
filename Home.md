@@ -5,6 +5,9 @@
 S012_김종헌 | S039_이상민 | S048_장승태 | S058_한종우 
  [@12251145](https://github.com/12251145) | [@Sangmin627](https://github.com/Sangmin627) | [@termblur](https://github.com/termblur) | [@gwd0311](https://github.com/gwd0311) 
 
+# About Soulmate
+원하는 이성을 소개해주는 소개팅 어플리케이션 입니다. 😘
+
 # 그라운드 룰
 
 - [Core Time & 공통 규칙](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#%EF%B8%8F-%EC%BD%94%EC%96%B4-%ED%83%80%EC%9E%84)
