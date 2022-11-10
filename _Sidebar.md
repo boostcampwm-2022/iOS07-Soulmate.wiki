@@ -1,0 +1,29 @@
+## [🏠Home](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki)
+
+## 📚Ground Rule
+
+- [코어 타임](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#️-코어-타임)
+- [팀 Rule](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Ground-Rule#팀-rule)
+- [Git Flow](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/협업-규칙#깃-플로우)
+- [Commit Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/협업-규칙#commit-convention)
+- [PR Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/협업-규칙#pr-convention)
+
+## 🛠️Spec
+
+- [기술 스택](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/기술스택)
+    - [MVVM Clean Architecture](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/기술스택#mvvm-clean-architecture)
+    - [Coordinator](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/기술스택#coordinator)
+    - [Swift Concurrency](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/기술스택#swift-concurrency)
+    - [Firebase](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/기술스택#firebase)
+    - [Combine](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/기술스택#combine)
+- [Architecture](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Diagrams)
+    - [Architecture Diagram](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Diagrams#architecture-diagram)
+    - [Communication Diagram](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Diagrams#communication-diagram)
+    - [Entity Diagram](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Diagrams#entity-diagram)
+
+## 📜Agile Log
+
+- Daily Scrum
+    - [Week1](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1)
+        - [Day2](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1#day2)
+        - [Day3](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1#day3)
