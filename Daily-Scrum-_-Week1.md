@@ -26,6 +26,8 @@
 - 기획 의도 작성하기
 - 앱 설명 작성하기
 - UI 구현하기
+![image](https://user-images.githubusercontent.com/64826110/200998525-c2fc4718-c10d-4b11-bdff-22b9184367ae.png)
+
 
 ### 🌡️ 상태체크
 - 종헌: 어제 방청소를 해서 기분이 좋다😄
