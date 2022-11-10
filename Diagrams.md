@@ -8,5 +8,5 @@
 
 ## Entity Diagram
 
-![Entity drawio](https://user-images.githubusercontent.com/109147915/200974890-b8a34d8c-453a-476c-874a-2c52555cca70.png)
+![2](https://user-images.githubusercontent.com/109147915/200975092-bdd3faa3-2211-4472-8a19-877494c6c8c2.png)
 
