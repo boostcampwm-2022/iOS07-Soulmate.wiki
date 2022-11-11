@@ -29,3 +29,4 @@
         - [Day3](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1#day3)
         - [Day4](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1#day4)
         - [Day5](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1#day5)
+        - [그룹 회고](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1#week1-%ED%9A%8C%EA%B3%A0)
