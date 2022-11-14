@@ -8,4 +8,5 @@
 
 ### ✅오늘 할 일
 - UI짜는 방식 통일하기
-- 
+- Usecase 정의, 레포지토리 정의 (코드x)
+- Combine과 UIKit 바인딩 extension 구현
