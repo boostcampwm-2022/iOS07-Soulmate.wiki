@@ -21,7 +21,7 @@ S012_김종헌 | S039_이상민 | S048_장승태 | S058_한종우
 | 주차 | 월요일 | 화요일 | 수요일 | 목요일 | 금요일 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | 1주차 | | [😎](https://warm-volleyball-5e3.notion.site/Week1_Day02-ba0dc0fb7fcf4da6847dcb2ec0e21d3f) | [😎](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1#day3) | [😎](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1#day4) | [😎](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week1#day5) |
-| 2주차 | | | | | |
+| 2주차 | [😎](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week2#day1) | | | | |
 | 3주차 | | | | | |
 | 4주차 | | | | | |
 | 5주차 | | | | | |
