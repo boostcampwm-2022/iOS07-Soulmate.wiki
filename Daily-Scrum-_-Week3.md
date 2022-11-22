@@ -26,3 +26,4 @@
 - 회원가입 UseCase와 Repository 구분 해야 함
 - 메인화면, 상세화면 ViewModel 바인딩
 - 마이페이지 내정보 수정 UI 구현
+- 마이페이지 UI 제대로 완성
