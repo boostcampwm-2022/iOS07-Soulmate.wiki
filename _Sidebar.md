@@ -8,6 +8,7 @@
 - [Commit Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/협업-규칙#commit-convention)
 - [PR Convention](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/협업-규칙#pr-convention)
 - [UI Design](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99#ui-design)
+- [Coordinator](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99#coordinator-pattern)
 
 ## 🛠️Spec
 
