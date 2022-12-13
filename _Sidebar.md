@@ -54,3 +54,4 @@
         - [Day4](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week5#day4)
     - [Week6](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week6)
         - [Day1](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week6#day1)
+        - [Day1](https://github.com/boostcampwm-2022/iOS07-Soulmate/wiki/Daily-Scrum-_-Week6#day2)
